@@ -80,8 +80,7 @@ export default function App() {
         }
       }
     } catch {}
-    // If no active session, open New Campaign modal
-    setIsNewCampaignOpen(true);
+    // If no active session, it will naturally fall back to showing the MainMenu
   }, []);
 
   // Save session to localStorage when updated
