@@ -1,0 +1,6 @@
+{
+  "name": "Crônicas do Destino - RPG Textual",
+  "description": "RPG baseado em texto interativo onde a IA atua como Mestre de Jogo e cada escolha molda a narrativa, o mundo e o destino do personagem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
